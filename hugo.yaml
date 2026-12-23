@@ -126,7 +126,6 @@ params:
   toc:
     displayTags: true
   page:
-    width: normal
     # The front matter description as a subtitle under the title.
     displayDescription: true
     # "Created on ... by ... / Modified on ... by ..." at the foot of each page:
