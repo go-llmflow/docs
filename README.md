@@ -2,7 +2,7 @@
 
 Documentation of [go-llmflow](https://github.com/go-llmflow), built with Hugo and
 the [tannevaled/hextra](https://github.com/tannevaled/hextra) fork (a submodule
-pinned at the release tag `v0.26.0`).
+pinned at the release tag `v0.27.0`).
 
 Published at <https://go-llmflow.github.io/docs/>:
 
