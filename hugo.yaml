@@ -135,4 +135,4 @@ params:
     history: true
   editURL:
     enable: true
-    base: "https://github.com/go-llmflow/docs/edit/main/content/en"
+    base: "https://github.com/go-llmflow/docs/edit/main/content"
